@@ -16,7 +16,7 @@ selected_papers: true
 social: true
 
 announcements:
-  enabled: false
+  enabled: true
   scrollable: true
   limit: 5
 
@@ -26,6 +26,6 @@ latest_posts:
   limit: 3
 ---
 
-I am a Research Specialist at **Duke Kunshan University**. I work on embodied AI, 3D visual perception, and robot learning: systems that have to see a scene, decide what to do, and carry it out under real sensing and hardware constraints.
+I am a Research Specialist at **Duke Kunshan University**. I work on **embodied AI, robotic manipulation, dexterous grasping, 3D visual perception, VLA models, and robot safety**—building systems that perceive complex 3D scenes, reason reliably, and act safely under real sensing and hardware constraints.
 
-Before DKU, I studied Information Engineering at **Sun Yat-sen University**. Recent work covers multi-view 3D scene editing, cross-device grasping, dexterous manipulation, and safety checks for foundation-model robot control. I also mentor undergraduate researchers in the lab.
+Before joining DKU, I received my B.Eng. in Information Engineering (Honors Program) from **[Sun Yat-sen University](https://www.sysu.edu.cn/)**, where I received the Class of 2025 Outstanding Undergraduate Thesis Award. I also mentor undergraduate researchers in the lab and serve as a reviewer for **ACM MM 2026** and **ICONIP 2026**.

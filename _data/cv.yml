@@ -4,7 +4,7 @@ cv:
   email: xg111@duke.edu
   location: Suzhou, Jiangsu, China
   image: ""
-  summary: Research Specialist at Duke Kunshan University working on 3D/4D scene understanding, diffusion policies, and embodied intelligence.
+  summary: Research Specialist at Duke Kunshan University working on embodied AI, robotic manipulation, dexterous grasping, 3D visual perception, VLA models, and robot safety.
 
   social_networks:
     - network: GitHub
@@ -23,23 +23,21 @@ cv:
         area: Information Engineering
         studyType: Bachelor of Engineering
         start_date: 2021-09
-        end_date: 2025-06
+        end_date: 2025-07
         score: "GPA 3.6/4.0"
         highlights:
-          - "Honors Program: selected as one of 23 students through a competitive university-wide process after the first year."
-          - "Class of 2025 Outstanding Undergraduate Thesis Award."
+          - "Honors Program: Selected as one of 23 students through a competitive university-wide selection process after the first year."
 
     Experience:
       - company: Duke Kunshan University
-        position: Research Specialist in Deep Learning and Pattern Recognition
+        position: Research Specialist
         location: Suzhou, China
-        start_date: 2025-06
+        start_date: 2025-07
         end_date: Present
-        summary: Working with Prof. Kaizhu Huang on 3D/4D computer vision, robotic manipulation, and neural learning systems.
+        summary: Advisor - Prof. Kaizhu Huang.
         highlights:
-          - Multi-view 3D object removal and scene completion with diffusion.
-          - Cross-device open-world robotic grasping in 3D point clouds.
-          - Dexterous manipulation and VLA policies on Unitree G1.
+          - Conduct research on embodied AI, robotic manipulation, 3D computer vision, and multi-view 3D reconstruction projects.
+          - Mentor undergraduate researchers in research methodologies, experiments, technical implementation, and problem-solving.
 
       - company: PIESAT Information Technology Co., Ltd.
         position: Software Development Intern
@@ -47,63 +45,98 @@ cv:
         start_date: 2024-01
         end_date: 2024-03
         highlights:
-          - Software development internship in industry.
+          - Contributed to software development for a national disaster prevention and mitigation project supporting emergency response.
+          - Participated in developing emergency resource dispatch and computer vision-based inspection systems for disaster response.
 
     Research:
+      - company: Agentic Robotics Safety and Benchmarking
+        position: "Duke Kunshan University (Advisor: Prof. Kaizhu Huang)"
+        location: Suzhou, China
+        start_date: 2026-10
+        end_date: Present
+        highlights:
+          - Built a real-world robotic manipulation platform integrating a 6-DoF Dobot CR5V2 arm, an electric two-finger gripper, and dual Intel RealSense cameras to support closed-loop robotic task execution, multi-view visual perception, and safety evaluations.
+          - Contributed to the design of safety-critical manipulation scenarios for RoboRisk-R, a real-world benchmark comprising 13 tasks across five risk categories, supporting 143 closed-loop evaluations.
+
+      - company: Large Language Model Safety and Model Editing
+        position: "Duke Kunshan University (Advisor: Prof. Kaizhu Huang)"
+        location: Suzhou, China
+        start_date: 2026-08
+        end_date: 2026-10
+        highlights:
+          - Contributed to research on SAFETYEDIT (ICLR 2027), a model-editing framework combining sparse refusal-related representation control with KV-cache signal propagation to investigate trigger-dependent jailbreak vulnerabilities in LLMs.
+
       - company: Diffusion-Based Multi-View 3D Object Removal
-        position: Research Project
-        location: Duke Kunshan University
-        start_date: 2026
+        position: "Duke Kunshan University (Advisor: Prof. Kaizhu Huang)"
+        location: Suzhou, China
+        start_date: 2026-01
         end_date: Present
-        summary: Reconstruction-aware multi-view object removal with continuous confidence distributions over independently inpainted views.
         highlights:
-          - Integrated 3DGS reliability estimation, proxy-to-full NeRF expert search, and conditional diffusion.
-          - Built CoRe-MV, a 50-scene synthetic benchmark with masks, depth, and calibrated cameras.
-          - Reduced Masked FID and warping error by 20.3% and 16.3% on average vs. NeRF/3DGS baselines.
+          - Developed a reconstruction-aware 3D object removal framework combining 3D Gaussian Splatting, NeRF-based expert search, and conditional diffusion to learn view-specific confidence distributions.
+          - Constructed CoRe-MV, a 50-scene synthetic dataset for multi-view 3D object removal, improving generalization across scenes while mitigating the sim-to-real domain gap.
+          - Reduced Masked FID by 20.3% and warping error by 20.5% across three benchmarks against leading competing methods.
 
-      - company: 3D Photorealistic Multi-view Object Removal and Scene Completion
-        position: Research Project
-        location: Duke Kunshan University
-        start_date: 2025
-        end_date: Present
-        summary: View-aware object removal framework (SPDP) with diffusion-based per-view sampling for consistent multi-view background reconstruction.
+      - company: Vision-Language-Action Learning for Humanoid Manipulation
+        position: Duke Kunshan University in Collaboration with FIVEAGES Intelligent Technology Co., Ltd.
+        location: Huzhou, China
+        start_date: 2026-01
+        end_date: 2026-03
         highlights:
-          - PSNR 29.19, outperforming OR-NeRF and NeRFiller on captured and generated datasets.
-          - Robust under multi-view inconsistencies by suppressing corrupted views.
+          - Developed a vision-guided data collection pipeline for the Unitree G1 humanoid robot, recording over 1,000 demonstration trajectories from programmatically controlled tabletop grasping tasks.
+          - Trained Vision-Language-Action (VLA) policies in NVIDIA Isaac Sim using collected demonstrations for autonomous robotic grasping and manipulation.
 
-      - company: Cross-Device Open-World Robotic Grasping in 3D Point Clouds
-        position: Research Project
-        location: Duke Kunshan University
-        start_date: 2025
-        end_date: 2026
-        summary: Category-agnostic grasping transferred across heterogeneous cameras and robot arms without retraining.
+      - company: Cross-Device Open-World Robotic Grasping
+        position: "Duke Kunshan University (Advisor: Prof. Kaizhu Huang)"
+        location: Suzhou, China
+        start_date: 2025-10
+        end_date: 2026-03
         highlights:
-          - 97.2% mean recognition and 85.1% mean grasp success across 13 real-world scenarios.
-          - SSGC-Seg and ScoreNet++ improved robustness under domain shift and lighting changes.
+          - Contributed to a training-free robotic grasping framework integrating SSGC-Seg for category-agnostic 3D point-cloud segmentation and ScoreNet++ for grasp candidate selection.
+          - Designed and conducted real-world grasping experiments across 13 scenarios using heterogeneous robotic arms and RGB-D cameras, achieving 97.2% object recognition and 85.1% grasp success without additional model training.
 
-      - company: Bio-Inspired Associative Memory Learning in Hopfield Networks
-        position: Research Project
-        location: Duke Kunshan University
-        start_date: 2024
-        end_date: 2025
-        summary: Predictive-Error Hopfield (PEH) framework for robust memory recall with biologically inspired learning.
+      - company: "Robotic Dexterous Hand Intelligence: A Survey"
+        position: "Duke Kunshan University (Advisor: Prof. Kaizhu Huang)"
+        location: Suzhou, China
+        start_date: 2025-10
+        end_date: 2026-02
         highlights:
-          - Strong gains over classical Hopfield and Storkey rules on MNIST and KMNIST under high memory load.
+          - Co-led a survey of robotic dexterous hand intelligence covering hardware design, actuation, transmission, sensing, and learning/control methods (RL, IL, diffusion policies, and VLA models).
+          - Systematically analyzed dexterous manipulation tasks, datasets, benchmarks, and open challenges in generalization and sim-to-real transfer.
 
-      - company: Dexterous Manipulation and Embodied Intelligence
-        position: Research Project
-        location: Duke Kunshan University
-        start_date: 2025
-        end_date: 2026
-        summary: RL/IL dexterous manipulation for deformable objects, with deployment on Unitree G1 and VLA policies.
+      - company: Data-Driven Power Network Topology Identification
+        position: "Sun Yat-sen University (Advisors: Prof. Chaoxian Wu & Prof. Yongli Zhu)"
+        location: Guangzhou, China
+        start_date: 2025-03
+        end_date: 2025-06
         highlights:
-          - Surveyed 300+ papers and 20+ dexterous robotic platforms.
-          - Covered grasping, deformable objects, tool use, assembly, and human-robot collaboration.
+          - First-authored a study on power network topology identification using LSTM-based feature extraction, anomaly detection, and clustering fusion, achieving up to 88% accuracy across three real-world power distribution networks.
+
+      - company: Deep Learning for Short-Term Wind Speed Prediction
+        position: "Sun Yat-sen University (Advisors: Prof. Chaoxian Wu & Prof. Yongli Zhu)"
+        location: Guangzhou, China
+        start_date: 2024-03
+        end_date: 2024-06
+        highlights:
+          - Conducted data processing and experimental validation of a VMD-SSA-GRU forecasting model, achieving 25.3% lower RMSE than VMD-SSA-LSTM and 60.2% lower RMSE than VMD-GRU.
+
+    Service:
+      - company: Conference Review Service
+        position: Reviewer
+        highlights:
+          - "ACM International Conference on Multimedia (ACM MM), 2026"
+          - "International Conference on Neural Information Processing (ICONIP), 2026"
+
+      - company: Teaching Assistant
+        position: Duke Kunshan University & Sun Yat-sen University
+        highlights:
+          - "DKU AI Summer Institute | Duke Kunshan University, 2026"
+          - "SE204 Python Programming | Sun Yat-sen University, Spring 2025"
+          - "SE350 Complex Network Theory | Sun Yat-sen University, Fall 2024"
 
     Awards:
       - title: Class of 2025 Outstanding Undergraduate Thesis Award
         date: 2025-06
-        awarder: Sun Yat-sen University
+        awarder: School of Systems Science and Engineering, Sun Yat-sen University
       - title: Outstanding Student Scholarship
         date: 2024-03
         awarder: Sun Yat-sen University
@@ -115,19 +148,20 @@ cv:
         awarder: National Contest
 
     Patents:
-      - title: A Kind of Intelligent Adaptive Spraying System for Ladle Lining
-        date: 2023-02
-        summary: "Patent No.: ZL 2023 2 2664527.1"
+      - title: An Intelligent Adaptive Spraying System and Method for Steel Ladle Lining
+        date: 2026-02
+        summary: "Chinese Invention Patent, No. ZL202311279652.9 (CN117085870B), granted February 2026."
 
     Skills:
-      - name: Programming & Frameworks
-        level: Advanced
+      - name: Programming & Tools
         icon: fa-solid fa-code
-        keywords: "Python, PyTorch, NumPy, Matlab, Open3D, Blender"
-      - name: Vision & Robotics
-        level: Advanced
+        keywords: "Python, C++, C, MATLAB, Linux, Git, GitHub, Docker, SSH, VS Code, Jupyter Notebook, Conda, LaTeX"
+      - name: Deep Learning & 3D Vision
+        icon: fa-solid fa-eye
+        keywords: "PyTorch, NumPy, OpenCV, Open3D, COLMAP, NeRF, 3D Gaussian Splatting (3DGS), Diffusion Models, Multi-view Geometry, Image Inpainting, VLMs, LoRA Fine-tuning, Point Cloud Processing"
+      - name: Robotics & Simulation
         icon: fa-solid fa-robot
-        keywords: "3D/4D Computer Vision, Isaac Gym, Isaac Sim, Embodied Intelligence"
+        keywords: "ROS 2, NVIDIA Isaac Sim, Isaac Gym, Blender, Vision-Language-Action (VLA), Robot Manipulation, Grasp Pose Estimation, RGB-D Perception, Imitation Learning, Robot Kinematics, Trajectory Planning, Cross-Device Grasping"
 
     Languages:
       - name: Chinese
@@ -138,4 +172,4 @@ cv:
     Interests:
       - name: Sports & Music
         icon: fa-solid fa-table-tennis-paddle-ball
-        keywords: "Table Tennis (DKU Varsity; former VP, SYSU Table Tennis Association), Tennis, Skiing, Guitar"
+        keywords: "Table Tennis (DKU Varsity Team; Vice President, SYSU Table Tennis Association, 2024), Tennis, Skiing, Guitar"

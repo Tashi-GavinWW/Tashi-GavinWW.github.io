@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2016-01-15 07:59:00-0400
+date: 2026-11-10 12:00:00+0800
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement with Markdown emoji! :sparkles: :smile:
+[**LEASH: Stay Safe in Agentic Robotics**](https://zhuqinfeng1999.github.io/LEASH/) and the **RoboRisk** benchmark are now public with [paper](https://arxiv.org/abs/2611.14115) and [code](https://github.com/zhuqinfeng1999/LEASH).

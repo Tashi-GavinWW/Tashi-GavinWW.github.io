@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Cross-Device Robotic Grasping
-description: Open-world grasping across heterogeneous cameras and robot arms
-img:
+description: Training-free open-world grasping across heterogeneous cameras and robot arms
+img: assets/img/publication_preview/grasping.jpg
 importance: 3
 category: work
 ---
 
-Category-agnostic robotic grasping transferred across heterogeneous sensors and manipulators without retraining.
+Category-agnostic, training-free robotic grasping in 3D point clouds transferred across heterogeneous sensors and manipulators ([SSRN](https://doi.org/10.2139/ssrn.6690927)).
 
-- Cameras: AiNSTEC PRO L200, RealSense D455
-- Arms: Elite EC66, Dobo CR
-- 97.2% mean recognition and 85.1% mean grasp success across 13 real-world scenarios
+- Integrates **SSGC-Seg** for category-agnostic 3D point-cloud segmentation and **ScoreNet++** for grasp candidate selection
+- Evaluated across 13 real-world scenarios with heterogeneous cameras (AiNSTEC PRO L200, RealSense D455) and robotic arms (Elite EC66, Dobot CR)
+- Achieves **97.2%** object recognition and **85.1%** grasp success without additional model training

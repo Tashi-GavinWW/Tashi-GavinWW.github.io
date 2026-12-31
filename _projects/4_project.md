@@ -1,14 +1,14 @@
 ---
 layout: page
-title: Dexterous Manipulation on Unitree G1
-description: RL/IL and VLA policies for embodied dexterous manipulation
-img:
+title: Dexterous Hand & Humanoid VLA
+description: Robotic dexterous hand survey and VLA policy learning on Unitree G1
+img: assets/img/publication_preview/dexterous.jpg
 importance: 4
 category: work
 ---
 
-Dexterous manipulation for deformable objects in simulation and on the **Unitree G1** humanoid platform.
+Dexterous manipulation survey and Vision-Language-Action (VLA) policy learning for humanoid manipulation ([Survey arXiv:2605.13925](https://arxiv.org/abs/2605.13925)).
 
-- Reinforcement learning and imitation learning for bimanual coordination
-- Vision-Language-Action policies for pick-and-place
-- Survey of 300+ papers and 20+ dexterous robotic platforms
+- Co-led a comprehensive survey of robotic dexterous hand intelligence covering hardware, actuation, sensing, RL/IL, diffusion policies, and VLA models
+- Built a vision-guided data collection pipeline for the **Unitree G1** humanoid robot, recording **1,000+** tabletop grasping trajectories
+- Trained Vision-Language-Action policies in **NVIDIA Isaac Sim** for autonomous visual manipulation
