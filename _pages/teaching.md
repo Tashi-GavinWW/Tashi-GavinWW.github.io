@@ -3,7 +3,7 @@ layout: page
 permalink: /teaching/
 title: teaching
 description: Teaching assistant and instructional experience.
-nav: true
+nav: false
 nav_order: 6
 calendar: false
 ---
