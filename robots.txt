@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://Tashi-GavinWW.github.io/sitemap.xml
