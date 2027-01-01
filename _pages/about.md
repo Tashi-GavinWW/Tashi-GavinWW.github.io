@@ -30,4 +30,4 @@ I am a Research Specialist at **Duke Kunshan University**. I work on **embodied 
 
 ### Education
 
-- **B.Eng. in Information Engineering**, [Sun Yat-sen University](https://www.sysu.edu.cn/) (2021 – 2025)
+- **B.Eng. in Information Engineering**, [Sun Yat-sen University](https://www.sysu.edu.cn/)
