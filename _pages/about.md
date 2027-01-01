@@ -27,3 +27,7 @@ latest_posts:
 ---
 
 I am a Research Specialist at **Duke Kunshan University**. I work on **embodied AI, robotic manipulation, dexterous grasping, 3D visual perception, VLA models, and robot safety**—building systems that perceive complex 3D scenes, reason reliably, and act safely under real sensing and hardware constraints.
+
+### Education
+
+- **B.Eng. in Information Engineering**, [Sun Yat-sen University](https://www.sysu.edu.cn/) (2021 – 2025)
